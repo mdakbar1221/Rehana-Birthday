@@ -1,0 +1,4 @@
+const symbols=['💜','✨','🌸','💫','🎉','🦋'];
+function celebrate(){for(let i=0;i<34;i++){const el=document.createElement('span');el.className='confetti';el.textContent=symbols[Math.floor(Math.random()*symbols.length)];el.style.left=Math.random()*100+'vw';el.style.animationDelay=Math.random()*1.1+'s';el.style.fontSize=(16+Math.random()*15)+'px';document.body.appendChild(el);setTimeout(()=>el.remove(),5000);}}
+document.getElementById('openBtn').addEventListener('click',()=>{document.getElementById('message').scrollIntoView({behavior:'smooth'});celebrate();});
+document.getElementById('confettiBtn').addEventListener('click',celebrate);
